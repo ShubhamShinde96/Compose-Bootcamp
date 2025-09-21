@@ -21,6 +21,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.shubham.jetbizzcard.ui.theme.JetBizzCardTheme
@@ -51,12 +52,13 @@ fun GreetingPreview() {
 fun CreateBizCard() {
     Surface(modifier = Modifier.fillMaxWidth().fillMaxHeight()) {
         Card(
-            modifier = Modifier.width(200.dp).height(390.dp),
+            modifier = Modifier.width(200.dp).height(390.dp).padding(12.dp),
             shape = RoundedCornerShape(corner = CornerSize(15.dp)),
+            colors = CardDefaults.cardColors(Color.White),
             elevation = CardDefaults.cardElevation(defaultElevation = 4.dp)
         ) {
 
         }
     }
-//    Text("BizCard")
+
 }
